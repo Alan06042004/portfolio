@@ -5,19 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
      <link rel="preconnect" href="https://fonts.googleapis.com" />
+         <meta name="description" content="Professionele Digitale Oplossingen voor Uw Online Succes.">
+
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
           
 </head>
 <body>
     
     
-<div class="max-w-full mx-auto px-2">
-<header class="max-w-full mx-auto px-6 md:px-12 py-4 flex flex-wrap items-center justify-between bg-gray-900 text-white">
+<div class="max-w-full mx-auto ">
+<header class="max-w-full mx-auto px-6 md:px-12 py-4 flex flex-wrap items-center justify-between ">
 
     <img src="assert/images/logo3.png" alt="logo"
 width="110"
 height="90">
+
+
+
 
 <input type="checkbox" id="menu-knop" class="peer sr-only" />
 <label
@@ -26,42 +32,24 @@ class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focusvisi
 >   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></label
 >
 
-<nav
-aria-label="Hoofdmenu"
-class="hidden w-full peer-checked:block md:block md:w-auto"
->
-<ul class="flex flex-col md:flex-row md:gap-2">
-<li>
-<a
-href="index.html"
-aria-current="page"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Home</a
->
-</li>
-<li>
-<a
-href="portfolio.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Portfolio</a
->
-</li>
-<li>
-<a
-href="project.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Project</a
->
-</li>
-<li>
-<a
-href="contact.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Contact</a
->
-</li>
+
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="flex flex-col md:flex-row md:gap-2">
+          <li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
+          <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
+          <li><a href="project.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Project</a></li>
+          <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
+          <div class="mt-4 flex items-center gap-3 md:mt-1 ">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-2 rounded bg-amber-500 px-4 py-2 text-sm font-bold  hover:bg-amber-400 transition"
+          >
+             Aanvragen
+            <span aria-hidden="true">&rarr;</span>
+          </a>
 </ul>
-</nav>
+        </ul>
+      </nav>
 </header>
 
 
@@ -72,7 +60,7 @@ class="bg-[url(assert/images/1.jpg)] bg-cover bg-center bg-gray-600 bg-blend-mul
 py-16 text-center"
 >
 <h1 class="mb-3 text-4xl font-bold tracking-tight text-white">
-web solution
+Webontwikkeling Services 
 </h1>
 <p class="mb-6 text-lg text-gray-100">
 
@@ -102,15 +90,72 @@ aria-hidden="true"
 
 <main>
     
+ <section id="services" class="mx-auto max-w-7xl px-6 py-16 md:px-10">
+      <div class="mb-8 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight text-gray-900">Mijn Services</h2>
+          <p class="mt-1 text-sm text-gray-600">Kies de digitale oplossing die het beste past bij uw project en budget.</p>
+        </div>
+      </div>
 
-<div class="grid grid-cols-4">
-<img
-src="images/"
-alt="Eerste voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
+ <div class="space-y-5">
+        
+        <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-xs transition hover:shadow-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="flex items-center justify-center bg-slate-800 p-8 text-white lg:col-span-3">
+              <div class="text-center">
+                <span class="inline-block rounded bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-400">SERVICE #01</span>
+                <p class="mt-2 text-lg font-bold">Custom Code</p>
+              </div>
+            </div>
+
+            <div class="p-6 lg:col-span-9">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-100 pb-4">
+                <div class="flex items-center gap-3">
+                  <span class="rounded bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">#HTML5 / CSS3(tailwindcss4) / JS</span>
+                  
+                </div>
+                <div class="flex items-center gap-2">
+                  <a href="contact.html" class="rounded bg-amber-500 px-4 py-2 text-xs font-bold  hover:bg-amber-400">
+                    Offerte Aanvragen &rarr;
+                  </a>
+                  <a href="project.html" class="rounded bg-blue-600 px-4 py-2 text-xs font-bold text-white hover:bg-blue-700">
+                    Bekijk Voorbeelden &rarr;
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold text-gray-900">Webontwikkeling</h3>
+
+              <div class="mt-4 grid grid-cols-2 gap-4 text-sm sm:grid-cols-4">
+                <div>
+                  <p class="text-xs text-gray-500">Type</p>
+                  <p class="font-bold text-gray-900">Op Maat</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Apparaten</p>
+                  <p class="font-bold text-gray-900">100% Responsive</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Technologie</p>
+                  <p class="font-bold text-gray-900">HTML, CSS, JS</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Talen</p>
+                  <p class="font-bold text-gray-900">NL / EN / Meertalig</p>
+                </div>
+              </div>
+
+              <p class="mt-4 text-sm , text-gray-600">
+                Ik ontwikkel volledig op maat gemaakte websites die responsive, gebruiksvriendelijk en visueel aantrekkelijk zijn. Of u een simpele landingspagina nodig heeft of een complexere meertalige website, ik zorg voor een eindresultaat dat uw verwachtingen overtreft.
+              </p>
+            </div>
+          </div>
+        </article>
+            
+
+
+
 <img
 src="images/"
 alt="Tweede voorbeeld"
@@ -170,7 +215,7 @@ class="aspect-video w-full object-cover rounded-lg"
 
 
 
-<footer class=" max-w-full mx-auto  flex flex-col gap-2 border-t border-gray-200 py-2  text-white my-4 text-sm text-gray600 bg-blue-400 sm:max-w-full mx-auto   flex-row items-center my-4 bg-blue-400 justify-between py-16 text-white">
+    <footer class="flex flex-col items-center gap-2 border-t border-gray-200 py-4 text-sm text-white bg-blue-400">
 <p>&copy; 2026 Alan Murphy</p>
 <p>ALAN@student.ap.be</p>
 </footer>

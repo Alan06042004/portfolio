@@ -1,68 +1,53 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-     <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="css/tailwind.css">
-          
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <meta name="description" content="Professionele Digitale Oplossingen voor Uw Online Succes.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    
-    
-<div class="max-w-full mx-auto px-2">
-<header class="max-w-full mx-auto px-6 md:px-12 py-4 flex flex-wrap items-center justify-between bg-gray-900 text-white">
+<body class="bg-white text-gray-900">
 
-    <img src="assert/images/logo3.png" alt="logo"
-width="110"
-height="90">
+  <div class="mx-auto max-w-full ">
+    <header class="mx-auto flex max-w-full flex-wrap items-center justify-between  px-6 py-4 md:px-12">
+      <img src="assert/images/logo3.png" alt="logo" width="110" height="90">
 
-<input type="checkbox" id="menu-knop" class="peer sr-only" />
-<label
-for="menu-knop"
-class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focusvisible:outline-2 md:hidden"
->   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></label
->
+      <input type="checkbox" id="menu-knop" class="peer sr-only" />
+      <label
+        for="menu-knop"
+        class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>
+        </svg>
+      </label>
 
-<nav
-aria-label="Hoofdmenu"
-class="hidden w-full peer-checked:block md:block md:w-auto"
->
-<ul class="flex flex-col md:flex-row md:gap-2">
-<li>
-<a
-href="index.html"
-aria-current="page"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Home</a
->
-</li>
-<li>
-<a
-href="portfolio.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Portfolio</a
->
-</li>
-<li>
-<a
-href="project.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Project</a
->
-</li>
-<li>
-<a
-href="contact.html"
-class="block px-3 py-2 rounded-lg text-white hover:bg-gray-100"
->Contact</a
->
-</li>
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="flex flex-col md:flex-row md:gap-2">
+          <li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
+          <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
+          <li><a href="project.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Project</a></li>
+          <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
+          <div class="mt-4 flex items-center gap-3 md:mt-1">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-2 rounded bg-amber-500 px-4 py-2 text-sm font-bold hover:bg-amber-400 transition"
+          >
+             Aanvragen
+            <span aria-hidden="true">&rarr;</span>
+          </a>
 </ul>
-</nav>
-</header>
+        </ul>
+      </nav>
+    </header>
+
+
+
+
 <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 ">
 <main>
 
@@ -133,7 +118,7 @@ class="aspect-video w-full object-cover rounded-lg"
 <p class="text-sm text-gray-600"></p>
 </aside>
 </div>
-<footer class=" max-w-full mx-auto  flex flex-col gap-2 border-t border-gray-200 py-2  text-white my-4 text-sm text-gray600 bg-blue-400 sm:max-w-full mx-auto   flex-row items-center my-4 bg-blue-400 justify-between py-16 text-white">
+    <footer class="flex flex-col items-center gap-2 border-t border-gray-200 py-4 text-sm text-white bg-blue-400">
 <p>&copy; 2026 Alan Murphy</p>
 <p>ALAN@student.ap.be</p>
 </footer>
