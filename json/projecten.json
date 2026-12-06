@@ -1,0 +1,44 @@
+[
+{
+"titel": "Project 1 — Serverbeheer",
+"samenvatting": "Installatie, configuratie en beheer van Windows- en Linux-servers.",
+"afbeelding": "assert/images/server.jpg",
+"alt": " ",
+"link": "project1.html"
+},
+{
+"titel": "Project 2 — Datacom en Netwerken",
+"samenvatting": "Basis van datacommunicatie, netwerken en verbindingen",
+"afbeelding": "assert/images/netwerk.jpg",
+"alt": "",
+"link": "project2.html"
+},
+{
+"titel": "Project 3 — Besturingsyssteem",
+"samenvatting": "Werken met Windows,Linux,commandos.",
+"afbeelding": "assert/images/besturingss.jpg",
+"alt": "",
+"link": "project3.html"
+},
+{
+"titel": "Project 4 — Scripting Intro",
+"samenvatting": "Automatiseren van taken met PowerShell, Bash en eenvoudige scripts.",
+"afbeelding": "assert/images/script.jpg",
+"alt": "",
+"link": "project4.html"
+},
+{
+"titel": "Project 5 — Projectvaardigheid",
+"samenvatting": "Samenwerken, plannen, documenteren en communiceren binnen IT-projecten....",
+"afbeelding": "assert/images/project.jpg",
+"alt": "",
+"link": "project5.html"
+},
+{
+"titel": "Project 6 — webtechnologie",
+"samenvatting": "Ontwikkelen en Ontwerpen van website met gebruik van Html CSS jAvascript en Api",
+"afbeelding": "assert/images/web.jpg",
+"alt": "",
+"link": "project6.html"
+}
+]

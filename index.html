@@ -4,53 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
      <link rel="preconnect" href="https://fonts.googleapis.com" />
          <meta name="description" content="Professionele Digitale Oplossingen voor Uw Online Succes.">
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/style.css">
-          
+     <script defer src="js/script.js"></script>
+    
+    
+ 
 </head>
-<body>
+<body >
     
     
 <div class="max-w-full mx-auto ">
-<header class="max-w-full mx-auto px-6 md:px-12 py-4 flex flex-wrap items-center justify-between ">
+<header class="mx-auto flex max-w-full flex-wrap items-center justify-between px-6 py-4 md:px-12">
+    <img src="assert/images/logo3.png" alt="logo" width="110" height="90">
 
-    <img src="assert/images/logo3.png" alt="logo"
-width="110"
-height="90">
+    <input type="checkbox" id="menu-knop" class="peer sr-only" />
+    <label
+      for="menu-knop"
+      class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>
+      </svg>
+    </label>
 
-
-
-
-<input type="checkbox" id="menu-knop" class="peer sr-only" />
-<label
-for="menu-knop"
-class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focusvisible:outline-2 md:hidden"
->   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></label
->
-
-
-      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col md:flex-row md:gap-2">
-          <li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
-          <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
-          <li><a href="project.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Project</a></li>
-          <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
-          <div class="mt-4 flex items-center gap-3 md:mt-1 ">
-          <a
-            href="contact.html"
-            class="inline-flex items-center gap-2 rounded bg-amber-500 px-4 py-2 text-sm font-bold  hover:bg-amber-400 transition"
-          >
-             Aanvragen
-            <span aria-hidden="true">&rarr;</span>
-          </a>
+<nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:gap-2">
+<li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
+<li class="group relative">
+ <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
+<ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow grouphover:block group-focus-within:block">
+<li><a href="project1.html" aria-current="page" class="block rounded px-3 py-2 font-bold hover:bg-gray-100">Serverbeheer</a>
+</li>
+<li><a href="project2.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Datacom en Netwerken</a>
+</li>
+<li><a href="project3.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Besturingssyteem</a>
+</li>
+<li><a href="project4.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Scripting Intro</a></li>
+<li><a href="project5.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Projectvaardigheid</a></li>
+<li><a href="project6.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">webtechnologie</a></li>
 </ul>
-        </ul>
-      </nav>
+</li>
+<li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
+</nav>
+
 </header>
+
 
 
    
@@ -60,13 +69,13 @@ class="bg-[url(assert/images/1.jpg)] bg-cover bg-center bg-gray-600 bg-blend-mul
 py-16 text-center"
 >
 <h1 class="mb-3 text-4xl font-bold tracking-tight text-white">
-Webontwikkeling Services 
+Portfolio
 </h1>
 <p class="mb-6 text-lg text-gray-100">
 
 </p>
 <a
-href="project.html"
+href="portfolio.html"
 class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2 font-semibold textgray-900 hover:bg-yellow-500"
 >
 Bekijk mijn projecten
@@ -105,7 +114,7 @@ aria-hidden="true"
             <div class="flex items-center justify-center bg-slate-800 p-8 text-white lg:col-span-3">
               <div class="text-center">
                 <span class="inline-block rounded bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-400">SERVICE #01</span>
-                <p class="mt-2 text-lg font-bold">Custom Code</p>
+                <p class="mt-2 text-lg font-bold"></p>
               </div>
             </div>
 
@@ -115,14 +124,7 @@ aria-hidden="true"
                   <span class="rounded bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">#HTML5 / CSS3(tailwindcss4) / JS</span>
                   
                 </div>
-                <div class="flex items-center gap-2">
-                  <a href="contact.html" class="rounded bg-amber-500 px-4 py-2 text-xs font-bold  hover:bg-amber-400">
-                    Offerte Aanvragen &rarr;
-                  </a>
-                  <a href="project.html" class="rounded bg-blue-600 px-4 py-2 text-xs font-bold text-white hover:bg-blue-700">
-                    Bekijk Voorbeelden &rarr;
-                  </a>
-                </div>
+                
               </div>
 
               <h3 class="mt-4 text-xl font-bold text-gray-900">Webontwikkeling</h3>
@@ -155,70 +157,138 @@ aria-hidden="true"
             
 
 
+        <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-xs transition hover:shadow-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="flex items-center justify-center bg-slate-800 p-8 text-white lg:col-span-3">
+              <div class="text-center">
+                <span class="inline-block rounded bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-400">SERVICE #02</span>
+                <p class="mt-2 text-lg font-bold"></p>
+              </div>
+            </div>
 
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Tweede voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
-<img
-src="images/"
-alt="Derde voorbeeld"
-width="1200"
-height="800"
-class="aspect-video w-full object-cover rounded-lg"
-/>
+            <div class="p-6 lg:col-span-9">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-100 pb-4">
+                <div class="flex items-center gap-3">
+                  <span class="rounded bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">Cisco packet-tracer/ ipv4/ipv6</span>
+                  
+                </div>
+                
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold text-gray-900">Netwerk opbouwen en beheren</h3>
+
+              <div class="mt-4 grid grid-cols-2 gap-4 text-sm sm:grid-cols-4">
+                <div>
+                  <p class="text-xs text-gray-500">Type</p>
+                  <p class="font-bold text-gray-900">Op Maat</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Apparaten</p>
+                  <p class="font-bold text-gray-900">100% Responsive</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Technologie</p>
+                  <p class="font-bold text-gray-900">cisco packet-tracer & concept van ipv4 & ipv6</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Talen</p>
+                  <p class="font-bold text-gray-900">NL / EN / Meertalig</p>
+                </div>
+              </div>
+
+              <p class="mt-4 text-sm , text-gray-600">
+                Ik maak gebruik van packet-tracer om volledig en goed geconfigureed netwerk op te bowen. ik ben nog aan het leren dus er is nog ruimt voor verbeteren
+              </p>
+            </div>
+          </div>
+        </article>
+        
+        <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-xs transition hover:shadow-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="flex items-center justify-center bg-slate-800 p-8 text-white lg:col-span-3">
+              <div class="text-center">
+                <span class="inline-block rounded bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-400">SERVICE #03</span>
+                <p class="mt-2 text-lg font-bold"></p>
+              </div>
+            </div>
+
+            <div class="p-6 lg:col-span-9">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-100 pb-4">
+                <div class="flex items-center gap-3">
+                  <span class="rounded bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">Virtuel machine</span>
+                  
+                </div>
+                
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold text-gray-900">Server beheer</h3>
+
+              <div class="mt-4 grid grid-cols-2 gap-4 text-sm sm:grid-cols-4">
+                <div>
+                  <p class="text-xs text-gray-500">Type</p>
+                  <p class="font-bold text-gray-900">Op Maat</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Apparaten</p>
+                  <p class="font-bold text-gray-900">100% Responsive</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Technologie</p>
+                  <p class="font-bold text-gray-900">Virtuel Machine</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Talen</p>
+                  <p class="font-bold text-gray-900">NL / EN / Meertalig</p>
+                </div>
+              </div>
+
+              <p class="mt-4 text-sm , text-gray-600">
+                Als Systeem en Netwerkbeheer studenten gebruik ik een virtual omgevening om server te optimaliseren en beheren. ik maak een copie van de staat van jouw server en data in een virtuel omgeving and beheer ik het en maak ik ook en backup ervan om mogelijk problemen zoals server crash te voorkomen.
+              </p>
+            </div>
+          </div>
+        </article>              
+
+
+
 </div>
 </main>
 
+<section id="extra" class="flex flex-col items-center gap-2 border-t border-gray-200 py-32 ">
 
+     
+        <div>
+          <a href="index.html" class="text-2xl font-extrabold tracking-wider text-white">
+            JOUW MERK
+          </a>
+          <p class="mt-3 text-sm leading-relaxed text-gray-400">
+            Ik help ondernemers en teams met heldere websites ontwikkelen, betrouwbaar netwerk en syteem opbowen en ben ik ook verantwoordelijk van de onderhoud en Troubleshooting van die systeem en netwerk.
+          </p>
+        </div>
+
+        <div class="space-y-3 pt-2 text-xs text-gray-300">
+          <div class="inline-flex items-center gap-3 rounded-lg border border-neutral-800 bg-neutral-900 px-3.5 py-2">
+            <span class="font-bold text-yellow-400"></span>
+            <span>Toegankelijke &amp; responsieve opbouw</span>
+          </div>
+          <div class="block">
+            <div class="inline-flex items-center gap-3 rounded-lg border border-neutral-800 bg-neutral-900 px-3.5 py-2">
+              <span class="font-bold text-blue-400"></span>
+              <span>Systeem- &amp; netwerkbeheer focus</span>
+            </div>
+         
+        </div>
+      </div>
+    </section>
 
 </div>
 
 
 
 
-    <footer class="flex flex-col items-center gap-2 border-t border-gray-200 py-4 text-sm text-white bg-blue-400">
-<p>&copy; 2026 Alan Murphy</p>
-<p>ALAN@student.ap.be</p>
-</footer>
+  <footer class="flex flex-col items-center gap-2 border-t border-gray-200 py-4 text-sm text-white bg-blue-400">
+      <p>&copy; <span data-jaar=>2026</span> Alan Murphy - systeem- en netwerkbeheer, AP Hogeschool</p>
+    </footer>
 </div>
 </body>
 </html>

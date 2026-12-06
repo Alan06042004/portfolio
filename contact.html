@@ -1,229 +1,287 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
 <head>
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <meta name="description" content="Professionele Digitale Oplossingen voor Uw Online Succes.">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="">
+</script>
+<script defer src="js/kaart-logo.js"></script>
+     <script defer src="js/script.js"></script>
+
+
 </head>
-<body class="bg-white text-gray-900">
+<body>
 
-  <div class="mx-auto max-w-full ">
-    <header class="mx-auto flex max-w-full flex-wrap items-center justify-between  px-6 py-4 md:px-12">
-      <img src="assert/images/logo3.png" alt="logo" width="110" height="90">
+<div class="mx-auto max-w-full ">
+ <header class="mx-auto flex max-w-full flex-wrap items-center justify-between px-6 py-4 md:px-12">
+    <img src="assert/images/logo3.png" alt="logo" width="110" height="90">
 
-      <input type="checkbox" id="menu-knop" class="peer sr-only" />
-      <label
-        for="menu-knop"
-        class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
-      >
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>
-        </svg>
-      </label>
+    <input type="checkbox" id="menu-knop" class="peer sr-only" />
+    <label
+      for="menu-knop"
+      class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>
+      </svg>
+    </label>
 
-      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col md:flex-row md:gap-2">
-          <li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
-          <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
-          <li><a href="project.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Project</a></li>
-          <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
-          <div class="mt-4 flex items-center gap-3 md:mt-1">
-          <a
-            href="contact.html"
-            class="inline-flex items-center gap-2 rounded bg-amber-500 px-4 py-2 text-sm font-bold hover:bg-amber-400 transition"
-          >
-             Aanvragen
-            <span aria-hidden="true">&rarr;</span>
-          </a>
+<nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:gap-2">
+<li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Home</a></li>
+<li class="group relative">
+ <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Portfolio</a></li>
+<ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow grouphover:block group-focus-within:block">
+<li><a href="project1.html" aria-current="page" class="block rounded px-3 py-2 font-bold hover:bg-gray-100">Serverbeheer</a>
+</li>
+<li><a href="project2.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Datacom en Netwerken</a>
+</li>
+<li><a href="project3.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Besturingssyteem</a>
+</li>
+<li><a href="project4.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Scripting Intro</a></li>
+<li><a href="project5.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">Projectvaardigheid</a></li>
+<li><a href="project6.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-gray-100">webtechnologie</a></li>
 </ul>
-        </ul>
-      </nav>
-    </header>
+</li>
+<li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800">Contact</a></li>
+</ul>
+</nav>
+</header>
 
-    <section class="bg-[url('assert/images/intro1.png')] bg-cover bg-center bg-gray-600 bg-blend-multiply py-16 text-center">
-      <h1 class="mb-3 text-4xl font-bold tracking-tight text-white">
-        Webontwikkeling Services
-      </h1>
-      <p class="mb-6 text-lg text-gray-100">
-        Samen bouwen we aan jouw online aanwezigheid.
-      </p>
-      <a
-        href="project.html"
-        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2 font-semibold text-gray-900 hover:bg-yellow-500"
-      >
-        Bekijk mijn projecten
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true">
-          <path d="M5 12h14M13 6l6 6-6 6" />
-        </svg>
-      </a>
-    </section>
+  <section class="bg-[url('assert/images/intro1.png')] bg-cover bg-center bg-gray-600 bg-blend-multiply py-16 text-center">
+    <h1 class="mb-3 text-4xl font-bold tracking-tight text-white">
+      Portfolio
+    </h1>
+    <p class="mb-6 text-lg text-gray-100">
+      Samen bouwen we aan jouw online aanwezigheid.
+    </p>
+    <a
+      href="portfolio.html"
+      class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2 font-semibold text-gray-900 hover:bg-yellow-500"
+    >
+      Bekijk mijn projecten
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg>
+    </a>
+  </section>
 
-   
-    <main class="mx-auto max-w-6xl px-6 py-12">
-      <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+  <div class="mx-auto max-w-6xl px-4 py-8">
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <main id="inhoud" class="md:col-span-2">
+        <h2 class="mb-2 text-3xl font-bold tracking-tight text-gray-900">
+          Contact
+        </h2>
+        <p class="mb-6 text-sm text-gray-600">
+          Heb je technische vragen over het onderhoud van je website of loop je tegen een updateprobleem aan? Beschrijf dan zo duidelijk mogelijk waar je tegenaan loopt dan zoek ik naar de beste oplossing die bij jouw probleem past.
+          <span class="font-semibold text-red-700">*</span>
+        </p>
 
-        
-        <article class="space-y-6">
-          <h2 class="text-3xl font-bold tracking-tight text-gray-900">
-            We can help you find what you’re looking for
-          </h2>
-
-          <div class="space-y-4 text-sm leading-relaxed text-gray-600">
-            <p>If you’re currently a buyer or seller, you can reply to any emails you’ve received from our support team or check out our Support Desk here.</p>
-            <p>We can also be reached toll-free at +1-888-658-VETTED (+1-888-658-8388) or you can schedule a call right now by visiting EmpireFlippers.com/call</p>
-            <p>If you’re contacting us to ask how much we think your website is worth you can give our Valuation Tool a try. It uses actual figures that you provide to come up with a realistic valuation.</p>
+        <form action="contact" method="POST" data-netlify="true" class="space-y-4">
+          <div>
+            <label for="naam" class="block text-sm font-medium text-gray-700">
+              naam <span class="text-red-700" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="naam"
+              name="naam"
+              autocomplete="name"
+              required
+              class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
+            >
           </div>
 
-        </article>
+          <div>
+            <label for="mail" class="block text-sm font-medium text-gray-700">
+              e-mail <span class="text-red-700" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="email"
+              id="mail"
+              name="email"
+              autocomplete="email"
+              required
+              class="peer mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
+            >
+            <p id="mail-hulp" class="mt-1 text-xs text-gray-500">
+              Vul een e-mailadres in zoals naam@voorbeeld.be.
+            </p>
+            <p class="mt-1 hidden text-xs font-semibold text-red-700 peer-user-invalid:block">
+              Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.
+            </p>
+          </div>
 
- 
-        <div>
-          <h2 class="mb-2 text-3xl font-bold tracking-tight text-gray-900">
-            Contact
-          </h2>
-          <p class="mb-6 text-sm text-gray-600">
-            stel je vraag overeen stage of een project. velden met een
-            <span class="font-semibold text-red-700">*</span> zijn verplicht.
+          <div>
+            <label for="gsm" class="block text-sm font-medium text-gray-700">
+              gsm-nummer
+            </label>
+            <input
+              type="tel"
+              id="gsm"
+              name="gsm"
+              autocomplete="tel"
+              pattern="04[0-9]{8}"
+              title="Tien cijfers, beginnend met 04, zonder spaties"
+              aria-describedby="gsm-hulp"
+              class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
+            >
+            <p id="gsm-hulp" class="mt-1 text-xs text-gray-500">
+              niet verplicht, tien cijfers zonder spaties, bijvoorbeeld 0412345678.
+            </p>
+          </div>
+
+          <div>
+            <label for="onderwerp" class="block text-sm font-medium text-gray-700">
+              onderwerp
+            </label>
+            <select
+              id="onderwerp"
+              name="onderwerp"
+              class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
+            >
+              <option value="">jouw opties</option>
+              <option value="onderhoud">onderhoud</option>
+              <option value="project">Project</option>
+              <option value="vraag">Een vraag</option>
+              <option value="afspraak">een afspraak</option>
+            </select>
+          </div>
+
+          <fieldset class="rounded border border-gray-300 px-4 py-3">
+            <legend class="px-2 text-sm font-semibold text-gray-700">
+              Hoe wil je antwoord krijgen ??
+            </legend>
+            <div class="space-y-1 text-sm">
+              <p>
+                <input type="radio" id="via-mail" name="antwoord" value="mail" checked>
+                <label for="via-mail">per e-mail</label>
+              </p>
+              <p>
+                <input type="radio" id="via-tel" name="antwoord" value="telefoon">
+                <label for="via-tel">per telefoon</label>
+              </p>
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="bericht" class="block text-sm font-medium text-gray-700">
+              je bericht <span class="text-red-700" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              id="bericht"
+              name="bericht"
+              rows="5"
+              required
+              class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
+            ></textarea>
+          </div>
+
+          <p class="pt-1 text-sm">
+            <input type="checkbox" id="kopie" name="kopie" value="ja" required>
+            <label for="kopie">
+              ik ga akkoord dat Alan mijn data gebruikt <span class="text-red-700" aria-hidden="true">*</span>
+            </label>
           </p>
 
-          <form action="contact" method="POST" data-netlify="true" class="space-y-4">
-            <div>
-              <label for="naam" class="block text-sm font-medium text-gray-700">
-                naam <span class="text-red-700" aria-hidden="true">*</span>
-              </label>
-              <input
-                type="text"
-                id="naam"
-                name="naam"
-                autocomplete="name"
-                required
-                class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
-              >
-            </div>
-
-            <div>
-              <label for="mail" class="block text-sm font-medium text-gray-700">
-                e-mail <span class="text-red-700" aria-hidden="true">*</span>
-              </label>
-              <input
-                type="email"
-                id="mail"
-                name="email"
-                autocomplete="email"
-                required
-                class="peer mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
-              >
-              <p id="mail-hulp" class="mt-1 text-xs text-gray-500">
-                Vul een e-mailadres in zoals naam@voorbeeld.be.
-              </p>
-              <p class="mt-1 hidden text-xs font-semibold text-red-700 peer-user-invalid:block">
-                Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.
-              </p>
-            </div>
-
-            <div>
-              <label for="gsm" class="block text-sm font-medium text-gray-700">
-                gsm-nummer
-              </label>
-              <input
-                type="tel"
-                id="gsm"
-                name="gsm"
-                autocomplete="tel"
-                pattern="04[0-9]{8}"
-                title="Tien cijfers, beginnend met 04, zonder spaties"
-                aria-describedby="gsm-hulp"
-                class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
-              >
-              <p id="gsm-hulp" class="mt-1 text-xs text-gray-500">
-                niet verplicht, tien cijfers zonder spaties, bijvoorbeeld 0412345678.
-              </p>
-            </div>
-
-            <div>
-              <label for="onderwerp" class="block text-sm font-medium text-gray-700">
-                onderwerp
-              </label>
-              <select
-                id="onderwerp"
-                name="onderwerp"
-                class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
-              >
-                <option value="">Maak een keuze</option>
-                <option value="stage">Stage</option>
-                <option value="project">Project</option>
-                <option value="vraag">Een vraag</option>
-              </select>
-            </div>
-
-            <fieldset class="rounded border border-gray-300 px-4 py-3">
-              <legend class="px-2 text-sm font-semibold text-gray-700">
-                Hoe wil je antwoord krijgen ??
-              </legend>
-              <div class="space-y-1 text-sm">
-                <p>
-                  <input type="radio" id="via-mail" name="antwoord" value="mail" checked>
-                  <label for="via-mail">per e-mail</label>
-                </p>
-                <p>
-                  <input type="radio" id="via-tel" name="antwoord" value="telefoon">
-                  <label for="via-tel">per telefoon</label>
-                </p>
-              </div>
-            </fieldset>
-
-            <div>
-              <label for="bericht" class="block text-sm font-medium text-gray-700">
-                je bericht <span class="text-red-700" aria-hidden="true">*</span>
-              </label>
-              <textarea
-                id="bericht"
-                name="bericht"
-                rows="5"
-                required
-                class="mt-1 w-full rounded border border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:border-blue-600 focus:bg-white focus:outline-none"
-              ></textarea>
-            </div>
-
-            <p class="pt-1 text-sm">
-              <input type="checkbox" id="kopie" name="kopie" value="ja" required>
-              <label for="kopie">
-                ik ga akkoord dat Lotte mijn bericht leest <span class="text-red-700" aria-hidden="true">*</span>
-              </label>
+          <div class="pt-2">
+            <button
+              type="submit"
+              class="rounded bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+            >
+              Verstuur
+            </button>
+            <p class="py-2 text-xs text-gray-500">
+              ik gebruik je gegevens enkel om je te antwoorden.
             </p>
+          </div>
+        </form>
+      
+<div id="kaart" class="relative z-0 mt-2 h-80 rounded-lg"></div>
 
-            <div class="pt-2">
-              <button
-                type="submit"
-                class="rounded bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-              >
-                Verstuur
-              </button>
-              <p class="py-2 text-xs text-gray-500">
-                ik gebruik je gegevens enkel om je te antwoorden.
-              </p>
-            </div>
-          </form>
-        </div>
+      </main>
 
-      </div>
-    </main>
-    
+      <aside class="h-fit rounded-lg bg-gray-100 p-4 md:col-span-1">
+        <div class="flex  gap-4">
+<img
+src="assert/images/pic.png"
+alt="Portretfoto van Alan"
+width="1200"
+height="800"
+class="size-30 rounded-full object-cover"
+/>
+<div>
+<p class="text-xl font-bold mb-6">AlanMurphy</p>
+<p class="text-gray-600">Ik ben Alan Murphy, student systeem- en netwerkbeheer. Tijdens mijn opleiding en projecten werk ik graag aan het opzetten, onderhouden en optimaliseren van systemen en netwerken, met oog voor betrouwbaarheid, veiligheid en duidelijke documentatie. Daarnaast verdiep ik me in webtechnologie om technische info en projecten helder en toegankelijk te presenteren.</p>
+</div>
+</div>
+<p class="text-xl font-bold mb-6 flex justify-center">Social Media</p>
+<div class="flex gap-2 flex justify-center">
+  
+
+    <!-- Social Media Icon Set Made With NiftyButtons.com -->
+<div class="social-icons" style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
+  <a href="https://www.facebook.com/alan.murphy.172945" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; width: 70px; height: 70px; padding: 14px; background: linear-gradient(135deg, #0716b9 0%, #0716b9 0%); border-radius: 15px; color: #ffffff; text-decoration: none;" >
+    <svg class="niftybutton-facebook" data-donate="true" data-tag="fac" data-name="Facebook" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet" width="36px" height="36px" style="width: 36px; height: 36px; display: block; fill: #ffffff;"><title>Facebook social icon</title>
+    <path d="M211.9 197.4h-36.7v59.9h36.7V433.1h70.5V256.5h49.2l5.2-59.1h-54.4c0 0 0-22.1 0-33.7 0-13.9 2.8-19.5 16.3-19.5 10.9 0 38.2 0 38.2 0V82.9c0 0-40.2 0-48.8 0 -52.5 0-76.1 23.1-76.1 67.3C211.9 188.8 211.9 197.4 211.9 197.4z" fill="#ffffff"></path>
+</svg>
+  </a>
+</div>
+
+    <!-- Social Media Icon Set Made With NiftyButtons.com -->
+<div class="social-icons" style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
+  <a href="https://x.com/MurphyA55263" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; width: 70px; height: 70px; padding: 19px; background: linear-gradient(135deg, #171519 0%, #080708 100%); border-radius: 50%; color: #ffffff; text-decoration: none;" >
+    <svg class="niftybutton-twitterx" data-donate="true" data-tag="twix" data-name="X (Twitter)" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet" width="58px" height="58px" style="width: 58px; height: 58px; display: block; fill: #ffffff;"><title>X (Twitter) social icon</title>
+<g transform="translate(64, 64) scale(0.75, 0.75)" fill="#ffffff">
+<path d="M403.2 48h78.643l-171.52 196.544L512 488h-158.016l-123.744-161.248L99.136 488H10.112l183.456-210.24L0 48h161.024l111.84 148.288L403.2 48zm-27.52 417.792h43.52L138.368 68.672H91.776z" fill="#ffffff"></path>
+</g>
+</svg>
+  </a>
+</div>
+<!-- Social Media Icon Set Made With NiftyButtons.com -->
+<div class="social-icons" style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
+  <a href="https://www.youtube.com/channel/UCn5kVp9E7M6zwA4GIPy8-pg" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; width: 70px; height: 70px; padding: 19px; background: linear-gradient(135deg, #c60606 0%, #e30b12 100%); border-radius: 15px; color: #ffffff; text-decoration: none;" >
+    <svg class="niftybutton-youtube" data-donate="true" data-tag="you" data-name="YouTube" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet" width="30px" height="30px" style="width: 58px; height: 58px; display: block; fill: #ffffff;"><title>YouTube social icon</title>
+    <path d="M422.6 193.6c-5.3-45.3-23.3-51.6-59-54 -50.8-3.5-164.3-3.5-215.1 0 -35.7 2.4-53.7 8.7-59 54 -4 33.6-4 91.1 0 124.8 5.3 45.3 23.3 51.6 59 54 50.9 3.5 164.3 3.5 215.1 0 35.7-2.4 53.7-8.7 59-54C426.6 284.8 426.6 227.3 422.6 193.6zM222.2 303.4v-94.6l90.7 47.3L222.2 303.4z" fill="#ffffff"></path>
+</svg>
+  </a>
+</div>
+</div>
+</div>
+      </aside>
+    </div>
+  </div>
+</div>
+  
     <section id="extra" class="flex flex-col items-center gap-2 border-t border-gray-200 py-32 ">
 
      
-        <div>
+      <div>
           <a href="index.html" class="text-2xl font-extrabold tracking-wider text-white">
             JOUW MERK
           </a>
           <p class="mt-3 text-sm leading-relaxed text-gray-400">
-            Ik help ondernemers en teams met heldere websites, betrouwbare infrastructuur en verzorgde digitale projecten.
+            Ik help ondernemers en teams met heldere websites ontwikkelen, betrouwbaar netwerk en syteem opbowen en ben ik ook verantwoordelijk van de onderhoud en Troubleshooting van die systeem en netwerk.
           </p>
+        </div>
         </div>
 
         <div class="space-y-3 pt-2 text-xs text-gray-300">
@@ -244,9 +302,9 @@
 
 
     <footer class="flex flex-col items-center gap-2 border-t border-gray-200 py-4 text-sm text-white bg-blue-400">
-      <p>&copy; 2026 Lotte Peeters - systeem- en netwerkbeheer, AP Hogeschool</p>
+      <p>&copy; 2026 Alan Murphy - systeem- en netwerkbeheer, AP Hogeschool</p>
     </footer>
-  </div>
-
-</body>
+    
+      
+    </body>
 </html>
